@@ -1,5 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Marcos%20Crisp&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Matem%C3%A1tica%20Computacional&descAlignY=58&descSize=18" width="100%" alt="Marcos Crisp"/>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=2000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=100&lines=Marcos+Crisp" alt="Marcos Crisp" />
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2C9AB7&center=true&vCenter=true&width=600&lines=Bacharel+em+Matem%C3%A1tica+Computacional+%40+UNIFESP;Transformando+dados+em+decis%C3%B5es" alt="Typing SVG" />
 </p>

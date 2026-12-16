@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=2000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=100&lines=Marcos+Crisp" alt="Marcos Crisp" />
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2C9AB7&center=true&vCenter=true&width=600&lines=Bacharel+em+Matem%C3%A1tica+Computacional+%40+UNIFESP;Transformando+dados+em+decis%C3%B5es" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=5000&pause=1500&color=2C9AB7&center=true&vCenter=true&width=600&lines=Bacharel+em+Matem%C3%A1tica+Computacional+%40+UNIFESP;Transformando+dados+em+decis%C3%B5es" alt="Typing SVG" />
 </p>
 
 ---
